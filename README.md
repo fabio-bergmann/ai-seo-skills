@@ -61,7 +61,7 @@ The skills work alone. What a session can't do is the part that runs between ses
 - Outreach from your site's own inbox
 - Every change measured against the 28 days before it
 
-In Claude Code, `/plugin install sightkick@seo-geo-skills` adds the skill and connects Sightkick's MCP server. Any other MCP client connects `https://app.sightkick.so/mcp`. Start with the [free AI visibility report](https://sightkick.so/free-ai-visibility-report?utm_source=seo-geo-skills&utm_medium=readme), no card needed.
+In Claude Code, `/plugin install sightkick@seo-geo-skills` adds the skill and connects Sightkick's MCP server. Any other MCP client connects `https://app.sightkick.so/mcp`. Start with the free [AI Visibility Checker](https://sightkick.so/tools/ai-visibility-checker?utm_source=seo-geo-skills&utm_medium=readme), no account needed.
 
 I build Sightkick, so take this section as the ad it is. The other skills never need it.
 
