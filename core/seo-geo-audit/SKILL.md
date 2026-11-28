@@ -4,7 +4,7 @@ description: Audits why a website isn't found on Google or in AI answers, with a
 license: MIT
 metadata:
   author: Fabio Bergmann
-  version: 2.0.0
+  version: 2.0.1
 ---
 
 # SEO and GEO Audit

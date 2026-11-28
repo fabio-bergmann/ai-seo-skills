@@ -4,7 +4,7 @@ description: Checks how AI answers treat a brand by asking a fixed set of buyer 
 license: MIT
 metadata:
   author: Fabio Bergmann
-  version: 2.0.0
+  version: 2.0.1
 ---
 
 # AI Visibility Check
@@ -55,7 +55,7 @@ Sort every cited URL:
 - **The brand's own page:** what does a rival page cited for the same prompt say that this one doesn't? That's a fix for seo-page-refresh. In matched groups, brands whose own pages were cited were named 40–49 points more often (TANNENBAUM).
 - **A third-party list, review or comparison that names rivals but not the brand:** the pitch list (step 5). Being on cited lists was the strongest of the factors one small vendor study tested for ChatGPT recommending a B2B software brand (r 0.64, 278 prompts, POSITION-LISTS, August 2026, before GPT-6).
 - **A rival's own page:** what it covers that the brand's site doesn't is a topic for seo-page-writer. ChatGPT's own searches lean on brand sites, with "official" and "price" among its rising search words (AHREFS-FANOUT).
-- **YouTube, Reddit, LinkedIn, review sites:** off-site options. Google's AI answers cite YouTube and Reddit heavily (AHREFS-AIO50). ChatGPT barely does: YouTube in about 2% of software answers (FOUNDATION-YT), Reddit in 1 answer in 43 by late September, before GPT-6 (AHREFS-FANOUT). A YouTube comparison that names the rivals and a founder's LinkedIn article are placements the brand can make itself (FOUNDATION-YT, SEMRUSH-LINKEDIN).
+- **YouTube, Reddit, LinkedIn, review sites:** off-site options. YouTube is the most-cited domain in Google's AI Overviews (8.75% of citations) and AI Mode (7.68%), and almost absent from ChatGPT (0.03%, August to October 2026, PROFOUND-YT). Reddit is cited by both: it leads the social and user sites ChatGPT cites, though ChatGPT cited that group 44% less from January to August 2026 while Google's AI cited it 52% more (SEMRUSH-UGC). A YouTube comparison that names the rivals and a founder's LinkedIn article are placements the brand can make itself (FOUNDATION-YT, SEMRUSH-LINKEDIN).
 
 AI models barely share sources: in one October 2026 study, ChatGPT shared about 5% of its cited pages with Google's AI (TJR). Read each AI model on its own.
 

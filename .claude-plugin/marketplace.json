@@ -6,14 +6,14 @@
     "url": "https://fabio.xyz"
   },
   "metadata": {
-    "version": "2.0.0"
+    "version": "2.0.1"
   },
   "plugins": [
     {
       "name": "ai-seo-skills",
       "source": "./",
       "description": "Five skills to run SEO and GEO for a website: a daily, weekly and monthly playbook, an audit with a crawl script, an AI visibility check, a page writer and a page refresh. No account needed.",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "author": { "name": "Fabio Bergmann", "url": "https://fabio.xyz" },
       "homepage": "https://github.com/fabio-bergmann/ai-seo-skills",
       "repository": "https://github.com/fabio-bergmann/ai-seo-skills",
@@ -32,7 +32,7 @@
       "name": "sightkick",
       "source": "./",
       "description": "Connects Sightkick, the AI SEO toolkit for agents, over MCP: AI answers tracked daily with history, Search Console, publishing and outreach. Needs a Sightkick account.",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "author": { "name": "Fabio Bergmann", "url": "https://fabio.xyz" },
       "homepage": "https://sightkick.so",
       "repository": "https://github.com/fabio-bergmann/ai-seo-skills",

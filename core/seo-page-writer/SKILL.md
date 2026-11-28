@@ -4,7 +4,7 @@ description: Decides whether a page is worth writing, then writes it to rank on 
 license: MIT
 metadata:
   author: Fabio Bergmann
-  version: 2.0.0
+  version: 2.0.1
 ---
 
 # SEO Page Writer

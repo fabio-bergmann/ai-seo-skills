@@ -112,6 +112,8 @@ Checked 2026-11-03.
 | SEMRUSH-TITLEYEAR | [Split test: adding month and year to the page title](https://www.semrush.com/blog/seo-split-test-result-adding-month-and-year-to-page-title) | Semrush, 2022-11-04 | vendor |
 | SEMRUSH-LINKEDIN | [LinkedIn and AI visibility](https://www.semrush.com/blog/linkedin-ai-visibility-study/) | Semrush, 2026-03-10 | vendor |
 | FOUNDATION-YT | [YouTube and AI citations](https://foundationinc.co/lab/youtube-ai-citations) | Foundation, 2026-10-23 | vendor |
+| PROFOUND-YT | [YouTube is the most cited domain in Google AI Overviews and AI Mode](https://www.tryprofound.com/blog/youtube-is-the-most-cited-domain-in-google-ai-overviews-and-ai-mode) | Profound, 2026-11-24 | vendor |
+| SEMRUSH-UGC | [AI citations to social media and UGC](https://www.semrush.com/blog/ai-citations-social-media-ugc/) | Semrush, 2026-11-23 | vendor |
 | BUZZSTREAM-BLOCKING | [Do news publishers that block AI crawlers get cited less?](https://www.buzzstream.com/blog/news-block-ai-bots-citations/) | BuzzStream, 2026-04-08 | vendor |
 | ORIGINALITY-NOAI | [noai and noimageai adoption](https://originality.ai/blog/noai-noimageai-adoption-dashboard) | Originality.ai, 2026-06 | vendor |
 | OTTERLY-REDDIT | [What happened when Reddit banned bot-boosted subreddits](https://otterly.ai/blog/reddit-ban-geo-experiment/) | Otterly, 2026-10-01 | vendor |

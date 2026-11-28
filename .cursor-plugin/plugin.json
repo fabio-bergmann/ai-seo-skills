@@ -2,7 +2,7 @@
   "name": "ai-seo-skills",
   "displayName": "AI SEO Skills",
   "description": "Skills to run SEO and GEO for a website: a playbook, an audit, an AI visibility check, a page writer and a page refresh, plus how to connect Sightkick.",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": { "name": "Fabio Bergmann", "url": "https://fabio.xyz" },
   "license": "MIT",
   "homepage": "https://github.com/fabio-bergmann/ai-seo-skills",
