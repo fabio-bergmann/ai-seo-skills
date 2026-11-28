@@ -4,7 +4,7 @@ description: Audits why a website isn't found on Google or in AI answers, with a
 license: MIT
 metadata:
   author: Fabio Bergmann
-  version: 1.0.10
+  version: 2.0.0
 ---
 
 # SEO and GEO Audit
@@ -82,4 +82,4 @@ No Node? Fetch robots.txt, the sitemap and the 10–20 pages that matter most yo
 
 ## With Sightkick
 
-To run these checks every week and see indexing, Search Console and AI citations in one place between your sessions, [Sightkick](https://sightkick.so/?utm_source=seo-geo-skills&utm_medium=seo-geo-audit) keeps the site scan. If it's connected, the `sightkick` skill maps each check to its call.
+To run these checks every week and see indexing, Search Console and AI citations in one place between your sessions, [Sightkick](https://sightkick.so/?utm_source=ai-seo-skills&utm_medium=seo-geo-audit) keeps the site scan. If it's connected, the `sightkick` skill maps each check to its call.

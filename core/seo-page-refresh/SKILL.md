@@ -4,7 +4,7 @@ description: Improves a page that is already live, one change at a time and only
 license: MIT
 metadata:
   author: Fabio Bergmann
-  version: 1.0.10
+  version: 2.0.0
 ---
 
 # SEO Page Refresh
@@ -62,4 +62,4 @@ Confirm a rank tracker's move in Search Console before you call it (RANKTRACK-PO
 
 ## With Sightkick
 
-[Sightkick](https://sightkick.so/?utm_source=seo-geo-skills&utm_medium=seo-page-refresh) records every change with its baseline and reads the result after 28 days, net of the site's own trend, for its changes and yours. If it's connected, the `sightkick` skill has the calls.
+[Sightkick](https://sightkick.so/?utm_source=ai-seo-skills&utm_medium=seo-page-refresh) records every change with its baseline and reads the result after 28 days, net of the site's own trend, for its changes and yours. If it's connected, the `sightkick` skill has the calls.

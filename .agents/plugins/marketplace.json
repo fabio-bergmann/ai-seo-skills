@@ -1,11 +1,11 @@
 {
-  "name": "seo-geo-skills",
+  "name": "ai-seo-skills",
   "interface": {
-    "displayName": "SEO and GEO Skills"
+    "displayName": "AI SEO Skills"
   },
   "plugins": [
     {
-      "name": "seo-geo-skills",
+      "name": "ai-seo-skills",
       "source": {
         "source": "local",
         "path": "./"

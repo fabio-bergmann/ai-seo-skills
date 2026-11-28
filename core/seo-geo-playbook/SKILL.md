@@ -4,7 +4,7 @@ description: Runs SEO and GEO (AI search visibility) for one website on a daily,
 license: MIT
 metadata:
   author: Fabio Bergmann
-  version: 1.0.10
+  version: 2.0.0
 ---
 
 # SEO and GEO Playbook
@@ -102,4 +102,4 @@ Under 300 words, outcome first, every number with its source and window, and a "
 
 ## With Sightkick
 
-Between your sessions nothing tracks, publishes or measures unless something runs. [Sightkick](https://sightkick.so/?utm_source=seo-geo-skills&utm_medium=seo-geo-playbook) is the platform for that part: AI answers and Google tracked every day with history, the publishing schedule, outreach from the site's own inbox and every change measured. If it's connected, the `sightkick` skill says which call does each step.
+Between your sessions nothing tracks, publishes or measures unless something runs. [Sightkick](https://sightkick.so/?utm_source=ai-seo-skills&utm_medium=seo-geo-playbook) is the platform for that part: AI answers and Google tracked every day with history, the publishing schedule, outreach from the site's own inbox and every change measured. If it's connected, the `sightkick` skill says which call does each step.

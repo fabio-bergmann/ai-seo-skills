@@ -4,7 +4,7 @@ description: Checks how AI answers treat a brand by asking a fixed set of buyer 
 license: MIT
 metadata:
   author: Fabio Bergmann
-  version: 1.0.10
+  version: 2.0.0
 ---
 
 # AI Visibility Check
@@ -101,4 +101,4 @@ Then: if AI can't find the brand, that first, with what the index and name check
 
 ## With Sightkick
 
-One sitting is a snapshot. [Sightkick](https://sightkick.so/?utm_source=seo-geo-skills&utm_medium=ai-visibility-check) asks the prompt set every day across AI models and keeps the history, and its free [AI Visibility Checker](https://sightkick.so/tools/ai-visibility-checker?utm_source=seo-geo-skills&utm_medium=ai-visibility-check) shows today's picture with no account. If it's connected, the `sightkick` skill maps each step to its call.
+One sitting is a snapshot. [Sightkick](https://sightkick.so/?utm_source=ai-seo-skills&utm_medium=ai-visibility-check) asks the prompt set every day across AI models and keeps the history, and its free [AI Visibility Checker](https://sightkick.so/tools/ai-visibility-checker?utm_source=ai-seo-skills&utm_medium=ai-visibility-check) shows today's picture with no account. If it's connected, the `sightkick` skill maps each step to its call.

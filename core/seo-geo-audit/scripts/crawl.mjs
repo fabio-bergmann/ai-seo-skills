@@ -20,7 +20,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const UA =
-  "seo-geo-skills-crawler/1.0 (+https://github.com/fabio-bergmann/seo-geo-skills)";
+  "ai-seo-skills-crawler/1.0 (+https://github.com/fabio-bergmann/ai-seo-skills)";
 
 // The bots that decide whether a page can be found and cited. "search" bots
 // and "user" fetchers should be allowed for GEO; "training" is the owner's
@@ -384,7 +384,7 @@ async function main() {
   while (queue.length && pages.size < opt.max) {
     const url = queue.shift();
     const path = new URL(url).pathname + new URL(url).search;
-    if (!allowed(robots, "seo-geo-skills-crawler", path).allowed) {
+    if (!allowed(robots, "ai-seo-skills-crawler", path).allowed) {
       pages.set(url, { url, status: "blocked by robots.txt" });
       continue;
     }

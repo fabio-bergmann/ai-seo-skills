@@ -1,0 +1,18 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "paths": ["./core"],
+  "groupings": [
+    {
+      "title": "Core",
+      "description": "The six skills a plain install brings.",
+      "skills": [
+        "seo-geo-playbook",
+        "seo-geo-audit",
+        "ai-visibility-check",
+        "seo-page-writer",
+        "seo-page-refresh",
+        "sightkick"
+      ]
+    }
+  ]
+}

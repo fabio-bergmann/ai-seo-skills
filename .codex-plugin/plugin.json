@@ -1,19 +1,19 @@
 {
-  "name": "seo-geo-skills",
-  "version": "1.0.10",
+  "name": "ai-seo-skills",
+  "version": "2.0.0",
   "description": "Skills to run SEO and GEO for a website: a playbook, an audit, an AI visibility check, a page writer and a page refresh, plus how to connect Sightkick.",
   "author": { "name": "Fabio Bergmann", "url": "https://fabio.xyz" },
-  "homepage": "https://github.com/fabio-bergmann/seo-geo-skills",
-  "repository": "https://github.com/fabio-bergmann/seo-geo-skills",
+  "homepage": "https://github.com/fabio-bergmann/ai-seo-skills",
+  "repository": "https://github.com/fabio-bergmann/ai-seo-skills",
   "license": "MIT",
   "keywords": ["seo", "geo", "aeo", "ai-search", "ai-visibility", "site-audit"],
-  "skills": "./skills/",
+  "skills": "./core/",
   "interface": {
-    "displayName": "SEO and GEO Skills",
+    "displayName": "AI SEO Skills",
     "shortDescription": "Get a site found on Google and named in AI answers",
     "developerName": "Fabio Bergmann",
     "category": "Productivity",
-    "websiteURL": "https://github.com/fabio-bergmann/seo-geo-skills",
+    "websiteURL": "https://github.com/fabio-bergmann/ai-seo-skills",
     "defaultPrompt": [
       "Audit my site for SEO and AI search.",
       "Does ChatGPT recommend my brand? Check it."
