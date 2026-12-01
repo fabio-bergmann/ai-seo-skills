@@ -1,10 +1,10 @@
 ---
-name: seo-geo-playbook
-description: Runs SEO and GEO (AI search visibility) for one website on a daily, weekly and monthly rhythm, with health checks, a weekly review of Google and AI answers, a skeptic go/hold/kill on what to write or fix next, a 30-day plan of pages handed to a publishing calendar, and a short weekly report on outcomes. Keeps its notes in a seo/ folder so every run picks up where the last one stopped. Use when the user asks to run, plan or manage SEO or GEO for their site, wants a weekly SEO report or an SEO routine, asks what to do next for organic traffic or AI mentions, or mentions an SEO autopilot, organic growth plan or getting found on Google and in ChatGPT. For a one-off audit use seo-geo-audit; to write one page use seo-page-writer.
+name: ai-seo-playbook
+description: Runs SEO and GEO (AI search visibility) for one website on a daily, weekly and monthly rhythm, with health checks, a weekly review of Google and AI answers, a skeptic go/hold/kill on what to write or fix next, a 30-day plan of pages handed to a publishing calendar, and a short weekly report on outcomes. Keeps its notes in a seo/ folder so every run picks up where the last one stopped. Use when the user asks to run, plan or manage SEO or GEO for their site, wants a weekly SEO report or an SEO routine, asks what to do next for organic traffic or AI mentions, or mentions an SEO autopilot, organic growth plan or getting found on Google and in ChatGPT. For a one-off audit use ai-seo-audit; to write one page use seo-page-writer.
 license: MIT
 metadata:
   author: Fabio Bergmann
-  version: 2.0.1
+  version: 2.1.0
 ---
 
 # SEO and GEO Playbook
@@ -33,7 +33,7 @@ You have no memory between runs, so everything lives in `seo/` in the site's rep
 
 1. Find in the repo, or ask the owner: the site, what it sells, the buyer, prices, the conversion (trial, sale, lead), 3–5 rivals, which data you can reach (Search Console, Bing Webmaster Tools, analytics, a backlink source, AI answers), and what you may do without asking.
 2. Write `seo/site.md`. Mark what you couldn't check `[SOURCE NEEDED]`.
-3. Run seo-geo-audit once, and ai-visibility-check once for the baseline.
+3. Run ai-seo-audit once, and ai-visibility-check once for the baseline.
 4. Fill `seo/pages.md` from the sitemap or the crawl.
 5. Stop. Show the owner `site.md`, the audit's five worst fixes and the baseline.
 
@@ -64,7 +64,7 @@ You have no memory between runs, so everything lives in `seo/` in the site's rep
 - **Rivals:** what changed on their sites (diff their sitemaps month to month) and in the answers that name them.
 - **Links and mentions:** new and lost links, pages that name the brand without a link.
 - **Refresh:** lists and comparisons whose prices or year went stale. Real changes only.
-- **Audit:** run seo-geo-audit again.
+- **Audit:** run ai-seo-audit again.
 - **The plan:** the next 30 days, below.
 
 ## The next 30 days
@@ -102,4 +102,4 @@ Under 300 words, outcome first, every number with its source and window, and a "
 
 ## With Sightkick
 
-Between your sessions nothing tracks, publishes or measures unless something runs. [Sightkick](https://sightkick.so/?utm_source=ai-seo-skills&utm_medium=seo-geo-playbook) is the platform for that part: AI answers and Google tracked every day with history, the publishing schedule, outreach from the site's own inbox and every change measured. If it's connected, the `sightkick` skill says which call does each step.
+Between your sessions nothing tracks, publishes or measures unless something runs. [Sightkick](https://sightkick.so/?utm_source=ai-seo-skills&utm_medium=ai-seo-playbook) is the platform for that part: AI answers and Google tracked every day with history, the publishing schedule, outreach from the site's own inbox and every change measured. If it's connected, the `sightkick` skill says which call does each step.

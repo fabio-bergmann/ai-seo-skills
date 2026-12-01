@@ -4,7 +4,7 @@ description: Checks how AI answers treat a brand by asking a fixed set of buyer 
 license: MIT
 metadata:
   author: Fabio Bergmann
-  version: 2.0.1
+  version: 2.1.0
 ---
 
 # AI Visibility Check
@@ -15,7 +15,7 @@ Read `references/ground-rules.md` first. The keys in brackets are in `references
 
 ## 1. The prompt set (once, then fixed)
 
-Write `seo/prompts.md` (template in the seo-geo-playbook skill, or make the table yourself): 20–25 questions a buyer would ask an AI before buying, in their words, not as keywords.
+Write `seo/prompts.md` (template in the ai-seo-playbook skill, or make the table yourself): 20–25 questions a buyer would ask an AI before buying, in their words, not as keywords.
 
 - **Where they come from:** sales and support questions, Search Console's longest queries, People Also Ask, Reddit threads, rivals' comparison pages.
 - **The mix:** problems ("how do I…"), the category ("best X for Y"), comparisons ("X vs Y", "alternatives to X"), and a few branded ones ("what is {brand}", "{brand} pricing", "{brand} vs {rival}", "{brand} reviews"), about one in seven, kept apart in every count. Branded prompts only reach people who already know the brand.
@@ -65,8 +65,8 @@ AI models barely share sources: in one October 2026 study, ChatGPT shared about 
 
 No page of the brand's own is cited, and the branded prompts ("what is {brand}") don't find its domain either. Then the answers can't be fixed page by page yet. Check in this order:
 
-1. **Is the site in the index the AI model searches?** Bing's index grounds Copilot: check Bing Webmaster Tools, or search Bing for the domain (BING-AIPERF). For Google's AI Overviews and AI Mode, check Search Console's page indexing report, or search Google for the domain. ChatGPT's search shows only sites that let OAI-SearchBot in (OPENAI-BOTS). A site missing from the index goes to seo-geo-audit first: nothing else helps until it's in.
-2. **Is another brand answering to the name?** Read what the answers say "{brand}" is. If they describe another product with the same name, every prompt reads as that one until the site and its profiles say plainly what the brand is: the same name with its category ("{brand}, the {category} for {buyer}") on the home page, the About page and every profile (seo-geo-audit, Gate 5). On the author's own SEO tool, in a first blind check with one AI model and web search (9 runs, 2026-11-09), no answer found its domain, and 3 of 9 described a drum app with the same name.
+1. **Is the site in the index the AI model searches?** Bing's index grounds Copilot: check Bing Webmaster Tools, or search Bing for the domain (BING-AIPERF). For Google's AI Overviews and AI Mode, check Search Console's page indexing report, or search Google for the domain. ChatGPT's search shows only sites that let OAI-SearchBot in (OPENAI-BOTS). A site missing from the index goes to ai-seo-audit first: nothing else helps until it's in.
+2. **Is another brand answering to the name?** Read what the answers say "{brand}" is. If they describe another product with the same name, every prompt reads as that one until the site and its profiles say plainly what the brand is: the same name with its category ("{brand}, the {category} for {buyer}") on the home page, the About page and every profile (ai-seo-audit, Gate 5). On the author's own SEO tool, in a first blind check with one AI model and web search (9 runs, 2026-11-09), no answer found its domain, and 3 of 9 described a drum app with the same name.
 3. **Then the usual work:** the pitch list (step 5) for third-party pages already cited for the buyer's questions, and pages of its own for the prompts where rivals are named (seo-page-writer).
 
 ## 5. The pitch list
@@ -86,7 +86,7 @@ After a change or a placement, ask the same prompts again, over weeks. Count wee
 
 ## What moves AI answers, and what doesn't
 
-Doesn't: llms.txt, schema as a lever, chunking pages, "noai" tags (`references/ground-rules.md`, Not levers). Does: bots that can get in (seo-geo-audit), pages that name the entity, carry a date and say something new (seo-page-writer), and other sites that name the brand. In one 46-prompt ChatGPT study, brands on six or more pages cited for a question were about six times likelier to be recommended than brands on one (VISIBLE-PLACEMENTS).
+Doesn't: llms.txt, schema as a lever, chunking pages, "noai" tags (`references/ground-rules.md`, Not levers). Does: bots that can get in (ai-seo-audit), pages that name the entity, carry a date and say something new (seo-page-writer), and other sites that name the brand. In one 46-prompt ChatGPT study, brands on six or more pages cited for a question were about six times likelier to be recommended than brands on one (VISIBLE-PLACEMENTS).
 
 ## Output
 

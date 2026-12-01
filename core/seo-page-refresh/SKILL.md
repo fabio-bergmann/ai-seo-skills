@@ -4,7 +4,7 @@ description: Improves a page that is already live, one change at a time and only
 license: MIT
 metadata:
   author: Fabio Bergmann
-  version: 2.0.1
+  version: 2.1.0
 ---
 
 # SEO Page Refresh

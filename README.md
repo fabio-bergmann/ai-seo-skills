@@ -10,7 +10,7 @@ Built by [Fabio Bergmann](https://fabio.xyz). I grow my own company with AI agen
 npx skills add fabio-bergmann/ai-seo-skills
 ```
 
-That installs the six skills in `core/`, and works for Claude Code, Codex, Cursor, OpenCode, Gemini CLI and dozens of other agents. One skill only: add `--skill seo-geo-audit`.
+That installs the six skills in `core/`, and works for Claude Code, Codex, Cursor, OpenCode, Gemini CLI and dozens of other agents. One skill only: add `--skill ai-seo-audit`. Updating from 2.0? Two skills have new names, see the [changelog](CHANGELOG.md).
 
 **Claude Code plugin:**
 
@@ -27,8 +27,8 @@ That installs the six skills in `core/`, and works for Claude Code, Codex, Curso
 
 | Skill | Ask your agent | What it does |
 | - | - | - |
-| [seo-geo-playbook](core/seo-geo-playbook/SKILL.md) | "Run SEO for my site", "Write this week's SEO report" | Daily health checks, a weekly review of Google and AI answers, monthly research, and a report on outcomes, with notes kept in a `seo/` folder |
-| [seo-geo-audit](core/seo-geo-audit/SKILL.md) | "Why isn't my site in ChatGPT?", "Audit my SEO" | A crawl script and five gates, from whether AI crawlers can get in to internal links and entity basics, with the fixes worst first |
+| [ai-seo-playbook](core/ai-seo-playbook/SKILL.md) | "Run SEO for my site", "Write this week's SEO report" | Daily health checks, a weekly review of Google and AI answers, monthly research, and a report on outcomes, with notes kept in a `seo/` folder |
+| [ai-seo-audit](core/ai-seo-audit/SKILL.md) | "Why isn't my site in ChatGPT?", "Audit my SEO" | A crawl script and five gates, from whether AI crawlers can get in to internal links and entity basics, with the fixes worst first |
 | [ai-visibility-check](core/ai-visibility-check/SKILL.md) | "Does ChatGPT recommend us?", "Who does AI name instead of us?" | A fixed set of buyer prompts, named, recommended and cited counted apart, and a pitch list from the pages AI answers cite |
 | [seo-page-writer](core/seo-page-writer/SKILL.md) | "Write a comparison page against X", "Should we write about Y?" | Five gates and a skeptic go, hold or kill, then a page written answer-first with every fact sourced |
 | [seo-page-refresh](core/seo-page-refresh/SKILL.md) | "Why did this page drop?", "Get more clicks from this page" | The smallest change the data asks for, the right wait for each kind of change, and a before-and-after reading |
@@ -47,7 +47,7 @@ npx skills add fabio-bergmann/ai-seo-skills --skill <name>
 - **Notes, not memory.** Your agent forgets between runs, so the skills keep a `seo/` folder: the site's facts with their sources, the buyer prompts, every page, every decision with its reason, a log and the weekly reports.
 - **Finding apart from deciding.** Every idea goes through gates and gets Go, Hold or Kill. If more than a third gets Go, the agent is cheering, not deciding.
 - **Real data or BLOCKED.** Every number has its source and date. What the agent can't reach is marked BLOCKED, never guessed.
-- **Every rule has a public source:** Google's documentation, studies and vendor data, each labelled for what it is, in [sources.md](core/seo-geo-playbook/references/sources.md). Sources checked 2026-11-03, rules re-checked every month.
+- **Every rule has a public source:** Google's documentation, studies and vendor data, each labelled for what it is, in [sources.md](core/ai-seo-playbook/references/sources.md). Sources checked 2026-11-03, rules re-checked every month.
 
 ## What they never do
 
@@ -57,7 +57,7 @@ npx skills add fabio-bergmann/ai-seo-skills --skill <name>
 - No date bumps without a real change.
 - No time on what doesn't move rankings or AI answers: llms.txt as an AI lever, schema to get cited, keyword density, content scores, toxic-link cleanups.
 
-The full list, with sources: [ground-rules.md](core/seo-geo-playbook/references/ground-rules.md).
+The full list, with sources: [ground-rules.md](core/ai-seo-playbook/references/ground-rules.md).
 
 ## With Sightkick
 

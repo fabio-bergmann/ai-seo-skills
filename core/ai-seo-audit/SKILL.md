@@ -1,10 +1,10 @@
 ---
-name: seo-geo-audit
+name: ai-seo-audit
 description: Audits why a website isn't found on Google or in AI answers, with a crawl script, and returns the fixes worst first, each with its evidence. Checks whether search and AI crawlers can get in (robots.txt, firewall blocks, noindex, nosnippet, content that needs JavaScript), indexing, titles, canonicals, internal links from a real crawl and the brand's entity basics. Use when the user asks for an SEO audit, technical SEO check, site audit or GEO audit, asks why their site isn't on Google, why ChatGPT, Perplexity or AI Overviews don't cite it, why pages aren't indexed, or whether the site is ready for AI search. Not for writing or rewriting content.
 license: MIT
 metadata:
   author: Fabio Bergmann
-  version: 2.0.1
+  version: 2.1.0
 ---
 
 # SEO and GEO Audit
@@ -82,4 +82,4 @@ No Node? Fetch robots.txt, the sitemap and the 10–20 pages that matter most yo
 
 ## With Sightkick
 
-To run these checks every week and see indexing, Search Console and AI citations in one place between your sessions, [Sightkick](https://sightkick.so/?utm_source=ai-seo-skills&utm_medium=seo-geo-audit) keeps the site scan. If it's connected, the `sightkick` skill maps each check to its call.
+To run these checks every week and see indexing, Search Console and AI citations in one place between your sessions, [Sightkick](https://sightkick.so/?utm_source=ai-seo-skills&utm_medium=ai-seo-audit) keeps the site scan. If it's connected, the `sightkick` skill maps each check to its call.
